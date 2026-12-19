@@ -1,0 +1,7 @@
+.subckt PLPT9_450MD_E_B59B66 A K
+Lpkg A N 2n Rser=1m
+Dlaser N K LD temp=25
+Dprotect K N ESD temp=25
+.model LD D(Is=2.03943456e-13 N=4.7 Rs=0.107 Cjo=1p M=0 Tt=0 Tnom=25)
+.model ESD D(Is=1n N=1.5 Rs=2 Cjo=0 Tt=0 Tnom=25)
+.ends PLPT9_450MD_E_B59B66

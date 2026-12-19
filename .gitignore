@@ -1,0 +1,19 @@
+# KiCad
+*-backups/
+.history/
+_restore_backup_*/
+_autosave-*
+*.kicad_prl
+fp-info-cache
+*.lck
+~*
+# LTspice outputs
+*.raw
+*.log
+*.net
+# Vendor simulation models (not redistributable, see sims/ notes in README)
+sims/EPCGaNLibrary.lib
+sims/EPC*.asy
+sims/SSM6K341NU.*
+# Local tooling
+.mcp.json
