@@ -3542,6 +3542,12 @@
 		(uuid "1b0fad8d-b64e-4f98-9057-98fffa04714f")
 	)
 	(junction
+		(at 80.01 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2fee8e64-d79f-4c4e-9b79-5ef95fdc4926")
+	)
+	(junction
 		(at 148.59 119.38)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3696,10 +3702,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ff2114dd-6d57-40be-997c-cfb9ab7cd4be")
-	)
-	(no_connect
-		(at 86.36 81.28)
-		(uuid "0621ce85-1933-4a3c-b4e8-263e0784e557")
 	)
 	(no_connect
 		(at 142.24 81.28)
@@ -4107,7 +4109,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 80.01) (xy 190.5 78.74)
+			(xy 149.86 73.66) (xy 148.59 73.66)
 		)
 		(stroke
 			(width 0)
@@ -4364,6 +4366,16 @@
 			(type default)
 		)
 		(uuid "aa110e6e-07c9-4a78-9f19-a310764cc747")
+	)
+	(wire
+		(pts
+			(xy 63.5 81.28) (xy 86.36 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "afe6bd12-e360-4bfa-89ca-959b8efdccb0")
 	)
 	(wire
 		(pts
@@ -4801,7 +4813,7 @@
 		)
 		(uuid "31d6e39b-986c-42f5-ac19-90d6ca2c4b1e")
 	)
-	(hierarchical_label "BIAS_GATE"
+	(hierarchical_label "BIAS_SET"
 		(shape output)
 		(at 165.1 71.12 0)
 		(effects
@@ -4884,6 +4896,18 @@
 			(justify right)
 		)
 		(uuid "946d026c-a1c6-4e67-8372-d4cf8739003b")
+	)
+	(hierarchical_label "BIAS_ISENSE"
+		(shape input)
+		(at 63.5 81.28 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1588)
+			)
+			(justify right)
+		)
+		(uuid "993ff3a5-95cd-449f-a5c6-e71de4aa6b53")
 	)
 	(hierarchical_label "USB_N"
 		(shape bidirectional)
@@ -7547,8 +7571,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 190.5 78.74 0)
-		(mirror y)
+		(at 148.59 73.66 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7558,18 +7581,17 @@
 		(dnp no)
 		(uuid "43f5afef-9d2a-4602-a864-b8176983e1c8")
 		(property "Reference" "TP21"
-			(at 189.23 78.7399 0)
+			(at 145.034 73.66 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 189.23 80.0099 0)
+			(at 149.8599 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7581,7 +7603,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 185.42 78.74 0)
+			(at 148.59 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7592,7 +7614,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 185.42 78.74 0)
+			(at 148.59 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7603,7 +7625,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 190.5 78.74 0)
+			(at 148.59 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7614,7 +7636,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 190.5 78.74 0)
+			(at 148.59 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9369,6 +9391,97 @@
 			(project "Laser_Driver"
 				(path "/a8e44147-498e-4a4e-9b94-25e89513960c/645699fb-a87b-4089-8fb8-852f03252e50"
 					(reference "C19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Small")
+		(at 80.01 81.28 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b579f21d-1a07-4925-82da-8b664d890971")
+		(property "Reference" "TP22"
+			(at 81.28 81.2799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint_Small"
+			(at 81.28 82.5499 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 85.09 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 85.09 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 80.01 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 80.01 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "33fcbd0d-9455-40ca-9097-fa377d4ca982")
+		)
+		(instances
+			(project "Laser_Driver"
+				(path "/a8e44147-498e-4a4e-9b94-25e89513960c/645699fb-a87b-4089-8fb8-852f03252e50"
+					(reference "TP22")
 					(unit 1)
 				)
 			)
@@ -11256,7 +11369,8 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 190.5 80.01 0)
+		(at 149.86 73.66 90)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11264,9 +11378,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
+		(fields_autoplaced yes)
 		(uuid "fc818bb9-5f94-4fa9-aab6-6e02b174208e")
 		(property "Reference" "#PWR071"
-			(at 190.5 86.36 0)
+			(at 156.21 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11277,17 +11392,18 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 190.5 83.82 0)
+			(at 153.67 73.6599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 190.5 80.01 0)
+			(at 149.86 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11298,7 +11414,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 190.5 80.01 0)
+			(at 149.86 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11309,7 +11425,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 190.5 80.01 0)
+			(at 149.86 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -2368,7 +2368,7 @@
 				)
 			)
 		)
-		(property "Value" "USB4105-GF-A"
+		(property "Value" "USB4105-GF-A-120"
 			(at 60.96 69.215 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2411,7 +2411,7 @@
 				)
 			)
 		)
-		(property "PN" "USB4105-GF-A"
+		(property "PN" "USB4105-GF-A-120"
 			(at 60.96 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -2422,7 +2422,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C3020560"
+		(property "LCSC" "C5184243"
 			(at 60.96 88.9 0)
 			(hide yes)
 			(show_name no)

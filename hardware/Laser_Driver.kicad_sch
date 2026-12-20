@@ -1281,7 +1281,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Vf_typ = 2V\nIf @4V = 1mA\nIf @24V = 11mA"
+	(text "Vf_typ = 2V\nI_f ~= 0.5mA "
 		(exclude_from_sim no)
 		(at 375.158 58.42 0)
 		(effects
@@ -1383,6 +1383,16 @@
 			(type default)
 		)
 		(uuid "1a4cbc5a-22d5-4167-8ffd-062bdbc28d56")
+	)
+	(wire
+		(pts
+			(xy 190.5 142.24) (xy 241.3 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "233901d6-45fa-43d6-afa8-78eac0945a7d")
 	)
 	(wire
 		(pts
@@ -1902,226 +1912,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small_US")
-		(at 292.1 54.61 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "08ec1b4b-c1fe-4f87-99cb-b29be5162e0d")
-		(property "Reference" "R1"
-			(at 294.64 53.3399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "510R"
-			(at 294.64 55.8799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 292.1 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 292.1 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "RES 510 OHM 1% 1/16W 0402"
-			(at 292.1 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PN" "RC0402FR-07510RL"
-			(at 292.1 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "TOL" ""
-			(at 294.64 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "LCSC" "C276273"
-			(at 292.1 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f2f2c4cc-4786-451e-8cbe-5b0d2301f90a")
-		)
-		(pin "2"
-			(uuid "1bb28f84-7536-4463-9350-8930650936b2")
-		)
-		(instances
-			(project "Laser_Driver"
-				(path "/a8e44147-498e-4a4e-9b94-25e89513960c"
-					(reference "R1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small_US")
-		(at 330.2 54.61 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0ad1fdd1-2924-4d5a-9483-e21e5b49b82e")
-		(property "Reference" "R4"
-			(at 332.74 55.8801 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "1K"
-			(at 332.74 53.3401 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 330.2 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 330.2 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "RES 1K OHM 1% 1/16W 0402"
-			(at 330.2 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PN" "RC0402FR-071KL"
-			(at 330.2 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C106235"
-			(at 330.2 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "6c90675b-89e8-4805-9629-ef82d28436d1")
-		)
-		(pin "1"
-			(uuid "f651112e-0e8c-4105-a246-ae1ea8fee85e")
-		)
-		(instances
-			(project "Laser_Driver"
-				(path "/a8e44147-498e-4a4e-9b94-25e89513960c"
-					(reference "R4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:TestPoint_Small")
 		(at 120.65 58.42 0)
 		(mirror y)
@@ -2326,7 +2116,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "2K"
+		(property "Value" "22K"
 			(at 358.14 55.8799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2359,7 +2149,7 @@
 				)
 			)
 		)
-		(property "Description" "RES 2K OHM 1% 1/16W 0402"
+		(property "Description" "RES 22K OHM 1% 1/16W 0402"
 			(at 355.6 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -2370,7 +2160,7 @@
 				)
 			)
 		)
-		(property "PN" "RC0402FR-072KL"
+		(property "PN" "RC0402FR-0722KL"
 			(at 355.6 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -2381,7 +2171,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C60488"
+		(property "LCSC" "C82868"
 			(at 355.6 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -2657,6 +2447,110 @@
 			(project "Laser_Driver"
 				(path "/a8e44147-498e-4a4e-9b94-25e89513960c"
 					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 292.1 54.61 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5e01e047-1f24-45da-8993-0171a74243b1")
+		(property "Reference" "R12"
+			(at 294.64 53.3399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "2K"
+			(at 294.64 55.8799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 292.1 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 292.1 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RES 2K OHM 1% 1/16W 0402"
+			(at 292.1 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "RC0402FR-072KL"
+			(at 292.1 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C60488"
+			(at 292.1 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f53e0c8e-fb83-4a25-90a3-b8b06b851d81")
+		)
+		(pin "1"
+			(uuid "59031b47-9438-4df4-a4c8-7b8965e7f257")
+		)
+		(instances
+			(project "Laser_Driver"
+				(path "/a8e44147-498e-4a4e-9b94-25e89513960c"
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -3478,7 +3372,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 304.8 54.61 0)
+		(at 304.8 54.61 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3487,8 +3381,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "91f98366-f593-4137-8023-e5a46c52ee4e")
-		(property "Reference" "R2"
+		(uuid "9151eab3-2bc5-4d55-a201-35a54e55d97e")
+		(property "Reference" "R13"
 			(at 307.34 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3496,10 +3390,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "510R"
+		(property "Value" "2K"
 			(at 307.34 55.8799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3507,7 +3401,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
@@ -3532,7 +3426,7 @@
 				)
 			)
 		)
-		(property "Description" "RES 510 OHM 1% 1/16W 0402"
+		(property "Description" "RES 2K OHM 1% 1/16W 0402"
 			(at 304.8 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -3543,7 +3437,7 @@
 				)
 			)
 		)
-		(property "PN" "RC0402FR-07510RL"
+		(property "PN" "RC0402FR-072KL"
 			(at 304.8 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -3554,19 +3448,7 @@
 				)
 			)
 		)
-		(property "TOL" ""
-			(at 307.34 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "LCSC" "C276273"
+		(property "LCSC" "C60488"
 			(at 304.8 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -3576,17 +3458,17 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "1"
-			(uuid "9bf59ef8-47fd-47ee-88db-00091af0ae60")
 		)
 		(pin "2"
-			(uuid "334583dd-e2a7-4aca-84fd-63aa438f8957")
+			(uuid "528d793e-13f3-4359-be2b-3e8609420a11")
+		)
+		(pin "1"
+			(uuid "81171a62-f667-436b-8d39-16d06a23d5f5")
 		)
 		(instances
 			(project "Laser_Driver"
 				(path "/a8e44147-498e-4a4e-9b94-25e89513960c"
-					(reference "R2")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -4365,7 +4247,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 317.5 54.61 0)
+		(at 342.9 54.61 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4374,31 +4256,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "c2914a3a-6ecb-400c-9b58-7db09737171a")
-		(property "Reference" "R3"
-			(at 320.04 53.3399 0)
+		(uuid "c311ee97-fdcc-4fcc-b596-5a377459abf8")
+		(property "Reference" "R46"
+			(at 345.44 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "510R"
-			(at 320.04 55.8799 0)
+		(property "Value" "49.9K"
+			(at 345.44 55.8799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 317.5 54.61 0)
+			(at 342.9 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4409,7 +4291,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 317.5 54.61 0)
+			(at 342.9 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4419,8 +4301,8 @@
 				)
 			)
 		)
-		(property "Description" "RES 510 OHM 1% 1/16W 0402"
-			(at 317.5 54.61 0)
+		(property "Description" "RES SMD 49.9K OHM 1% 1/16W 0402"
+			(at 342.9 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4430,8 +4312,8 @@
 				)
 			)
 		)
-		(property "PN" "RC0402FR-07510RL"
-			(at 317.5 54.61 0)
+		(property "PN" "RC0402FR-0749K9L"
+			(at 342.9 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4441,8 +4323,8 @@
 				)
 			)
 		)
-		(property "TOL" ""
-			(at 320.04 57.15 0)
+		(property "TOL" "1%"
+			(at 345.44 57.1499 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4450,11 +4332,11 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "LCSC" "C276273"
-			(at 317.5 54.61 0)
+		(property "LCSC" "C137969"
+			(at 342.9 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4463,17 +4345,17 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "1"
-			(uuid "d01bd633-f8f8-4d4c-8411-d8fb00975674")
 		)
 		(pin "2"
-			(uuid "26dc0866-d7e1-46ac-98d9-a22d68ca10a1")
+			(uuid "b46b9c53-40a2-43c7-b59e-69bdc2675ad7")
+		)
+		(pin "1"
+			(uuid "8620f708-84c7-496b-b925-cc85cb9665f6")
 		)
 		(instances
 			(project "Laser_Driver"
 				(path "/a8e44147-498e-4a4e-9b94-25e89513960c"
-					(reference "R3")
+					(reference "R46")
 					(unit 1)
 				)
 			)
@@ -5045,6 +4927,110 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 317.5 54.61 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d4f50298-a261-4d64-bd25-c2041961f379")
+		(property "Reference" "R15"
+			(at 320.04 53.3399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "2K"
+			(at 320.04 55.8799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 317.5 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 317.5 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RES 2K OHM 1% 1/16W 0402"
+			(at 317.5 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "RC0402FR-072KL"
+			(at 317.5 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C60488"
+			(at 317.5 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "7c1fe0e5-bdac-4aaf-ae87-24182c1a23be")
+		)
+		(pin "1"
+			(uuid "2f0c2f48-7c1d-4766-88c2-1882b42ddc78")
+		)
+		(instances
+			(project "Laser_Driver"
+				(path "/a8e44147-498e-4a4e-9b94-25e89513960c"
+					(reference "R15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:LED")
 		(at 292.1 62.23 90)
 		(unit 1)
@@ -5320,7 +5306,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 342.9 54.61 0)
+		(at 330.2 54.61 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5329,9 +5315,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "e2d81148-c5cb-4103-a361-35fbe26bd97f")
-		(property "Reference" "R5"
-			(at 345.44 53.3399 0)
+		(uuid "f5bbbb66-5d73-4eb4-ab7b-ba9386826345")
+		(property "Reference" "R45"
+			(at 332.74 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5341,8 +5327,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10K"
-			(at 345.44 55.8799 0)
+		(property "Value" "5.1K"
+			(at 332.74 55.8799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5353,7 +5339,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 342.9 54.61 0)
+			(at 330.2 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5364,7 +5350,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 342.9 54.61 0)
+			(at 330.2 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5374,8 +5360,8 @@
 				)
 			)
 		)
-		(property "Description" "RES 10K OHM 1% 1/16W 0402"
-			(at 342.9 54.61 0)
+		(property "Description" "RES 5.1K OHM 1% 1/16W 0402"
+			(at 330.2 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5385,8 +5371,8 @@
 				)
 			)
 		)
-		(property "PN" "RC0402FR-0710KL"
-			(at 342.9 54.61 0)
+		(property "PN" "RC0402FR-075K1L"
+			(at 330.2 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5397,7 +5383,7 @@
 			)
 		)
 		(property "TOL" "1%"
-			(at 342.9 54.61 0)
+			(at 332.74 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5405,10 +5391,11 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "LCSC" "C60490"
-			(at 342.9 54.61 0)
+		(property "LCSC" "C105872"
+			(at 330.2 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5419,15 +5406,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "20374f12-0239-4fc8-98e1-f244043193a4")
+			(uuid "b0ce2765-f29a-48c8-b291-c201989982da")
 		)
 		(pin "2"
-			(uuid "c24d1227-3e6a-427e-9841-56bd71846e04")
+			(uuid "d02faaea-2023-4d3d-827a-32c0aefd5ddc")
 		)
 		(instances
 			(project "Laser_Driver"
 				(path "/a8e44147-498e-4a4e-9b94-25e89513960c"
-					(reference "R5")
+					(reference "R45")
 					(unit 1)
 				)
 			)
@@ -5623,7 +5610,17 @@
 				(justify left top)
 			)
 		)
-		(pin "BIAS_GATE" output
+		(pin "BIAS_ISENSE" input
+			(at 190.5 142.24 0)
+			(uuid "51d15965-8340-4814-813d-8325568c773b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BIAS_SET" output
 			(at 190.5 139.7 0)
 			(uuid "0af2a065-6129-44b2-b38e-a9d843a27b92")
 			(effects
@@ -5839,7 +5836,17 @@
 				(justify left top)
 			)
 		)
-		(pin "BIAS_GATE" input
+		(pin "BIAS_ISENSE" output
+			(at 241.3 142.24 180)
+			(uuid "7eb2df40-0961-4a0f-9656-4d776e15c5d5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BIAS_SET" input
 			(at 241.3 139.7 180)
 			(uuid "54cb3701-8608-4552-a3c7-54fca491a968")
 			(effects
